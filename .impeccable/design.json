@@ -1,0 +1,474 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-07T07:15:00Z",
+  "title": "Design System: Mohammad Khan, Software Showcase",
+  "seededFrom": {
+    "world": "bd1d08bb7286fd2e",
+    "seed": "seed:bd1d08bb7286fd2e"
+  },
+  "extensions": {
+    "colorMeta": {
+      "note-stock": {
+        "role": "neutral",
+        "displayName": "Note Stock",
+        "canonical": "#f1f4ec",
+        "tonalRamp": [
+          "#0a0c07",
+          "#252722",
+          "#444640",
+          "#656760",
+          "#888a83",
+          "#acafa8",
+          "#cfd2cb",
+          "#edefeb"
+        ]
+      },
+      "note-stock-deep": {
+        "role": "neutral",
+        "displayName": "Note Stock Deep",
+        "canonical": "#e6ebe0",
+        "tonalRamp": [
+          "#090c06",
+          "#242820",
+          "#43473e",
+          "#64685e",
+          "#868b81",
+          "#abb0a5",
+          "#ced3c9",
+          "#edf0e9"
+        ]
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#b4c2b6",
+        "tonalRamp": [
+          "#050e07",
+          "#1f2a21",
+          "#3d493f",
+          "#5d6a5f",
+          "#808d82",
+          "#a4b2a6",
+          "#c8d5ca",
+          "#e9f1ea"
+        ]
+      },
+      "rule-dark": {
+        "role": "neutral",
+        "displayName": "Dark Rule",
+        "canonical": "#7f9a8a",
+        "tonalRamp": [
+          "#0c150f",
+          "#27322b",
+          "#455249",
+          "#667568",
+          "#7f9a8a",
+          "#a2b9aa",
+          "#c9d9ce",
+          "#eaf1ec"
+        ]
+      },
+      "ink-text": {
+        "role": "neutral",
+        "displayName": "Ink Text",
+        "canonical": "#14201b",
+        "tonalRamp": [
+          "#040e09",
+          "#1d2a24",
+          "#3b4943",
+          "#5c6a64",
+          "#7f8d87",
+          "#a3b2ab",
+          "#c7d5ce",
+          "#e8f1ed"
+        ]
+      },
+      "muted-text": {
+        "role": "neutral",
+        "displayName": "Muted Text",
+        "canonical": "#3f4f46",
+        "tonalRamp": [
+          "#030e08",
+          "#1b2a22",
+          "#3a4940",
+          "#5a6b61",
+          "#7d8e84",
+          "#a1b3a9",
+          "#c5d6cc",
+          "#e7f1eb"
+        ]
+      },
+      "ink-green": {
+        "role": "primary",
+        "displayName": "Ink Green",
+        "canonical": "#0a3d31",
+        "tonalRamp": [
+          "#001209",
+          "#002f24",
+          "#204f42",
+          "#427163",
+          "#659586",
+          "#89baaa",
+          "#afddce",
+          "#dbf6ec"
+        ]
+      },
+      "working-green": {
+        "role": "primary",
+        "displayName": "Working Green",
+        "canonical": "#0f6b4f",
+        "tonalRamp": [
+          "#001403",
+          "#00331c",
+          "#00543a",
+          "#21775a",
+          "#4b9b7c",
+          "#71c1a1",
+          "#9be3c5",
+          "#cffae7"
+        ]
+      },
+      "working-green-hover": {
+        "role": "primary",
+        "displayName": "Working Green Hover",
+        "canonical": "#0b5640",
+        "tonalRamp": [
+          "#001305",
+          "#00321e",
+          "#03523c",
+          "#32745d",
+          "#57997f",
+          "#7cbea4",
+          "#a4e1c7",
+          "#d4f8e9"
+        ]
+      },
+      "mint": {
+        "role": "secondary",
+        "displayName": "Guilloche Mint",
+        "canonical": "#8fd9b8",
+        "tonalRamp": [
+          "#001403",
+          "#00331b",
+          "#005339",
+          "#2a7659",
+          "#519a7c",
+          "#76c0a0",
+          "#9fe2c4",
+          "#d2f9e6"
+        ]
+      },
+      "serial-red": {
+        "role": "tertiary",
+        "displayName": "Serial Red",
+        "canonical": "#b3261e",
+        "tonalRamp": [
+          "#380000",
+          "#630000",
+          "#8c0000",
+          "#b62921",
+          "#e05446",
+          "#ff7b6a",
+          "#ffa593",
+          "#ffd6c9"
+        ]
+      },
+      "on-ink": {
+        "role": "neutral",
+        "displayName": "Note Stock (on ink)",
+        "canonical": "#f1f4ec",
+        "tonalRamp": [
+          "#0a0c07",
+          "#252722",
+          "#444640",
+          "#656760",
+          "#888a83",
+          "#acafa8",
+          "#cfd2cb",
+          "#edefeb"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display-hero": {
+        "displayName": "Display",
+        "purpose": "The single hero sentence and the project page title, Tiro Bangla on ink."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Project note names."
+      },
+      "numeral-denomination": {
+        "displayName": "Denomination",
+        "purpose": "The count of working programs, in mint, lower right of the note face."
+      },
+      "numeral-serial-big": {
+        "displayName": "Specimen Serial",
+        "purpose": "Large red serial on the specimen note."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "Hero and project-page intro, max 46ch."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text; 1.8 line height under Bangla."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Buttons, pills, links."
+      },
+      "serial": {
+        "displayName": "Serial",
+        "purpose": "Serial numbers such as № 001, tabular figures."
+      },
+      "micro": {
+        "displayName": "Microprint",
+        "purpose": "Decorative aria-hidden strips on note edges and paper dividers; carries no information."
+      }
+    },
+    "shadows": [
+      {
+        "name": "none",
+        "value": "none",
+        "purpose": "No box-shadow is used anywhere; depth is borders, inset rules, tone steps, a double rule and an offset mint outline."
+      },
+      {
+        "name": "window-aperture",
+        "value": "outline: 1px solid #8fd9b8; outline-offset: 5px",
+        "purpose": "Frames the hero window on the ink field."
+      },
+      {
+        "name": "inner-rule",
+        "value": "inset: 6px; border: 1px solid #7f9a8a; border-radius: 3px",
+        "purpose": "Second rule inside every note card (dashed on the specimen)."
+      },
+      {
+        "name": "double-rule",
+        "value": "border-top: 5px double #0a3d31",
+        "purpose": "Heads each point in the \"what you get\" band."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Shared out-expo easing for all transitions and the guilloche reveal."
+      },
+      {
+        "name": "guilloche-reveal",
+        "value": "1.6s cubic-bezier(0.16, 1, 0.3, 1) backwards; opacity 0 to 1, scale 1.06 to 1",
+        "purpose": "Single entrance on the hero guilloche SVG as a whole; individual paths are not animated."
+      },
+      {
+        "name": "state-transition",
+        "value": "0.25s on background-color, color, border-color, transform",
+        "purpose": "Buttons, pills, and switches."
+      },
+      {
+        "name": "shot-hover",
+        "value": "transform: scale(1.03) over 0.6s, origin top left",
+        "purpose": "Cropped screenshot inside a note card window on hover."
+      },
+      {
+        "name": "press",
+        "value": "translateY(1px)",
+        "purpose": "Active state on buttons."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "reveal animation: none; transition-duration: 0.01ms; scroll-behavior: auto",
+        "purpose": "prefers-reduced-motion: reduce handling."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "tiny-header",
+        "value": "400px"
+      },
+      {
+        "name": "nav-collapse",
+        "value": "620px"
+      },
+      {
+        "name": "specimen-stack",
+        "value": "760px"
+      },
+      {
+        "name": "columns-collapse",
+        "value": "860px"
+      }
+    ],
+    "layout": {
+      "wrap": "1180px",
+      "gutter": "clamp(16px, 4vw, 40px)",
+      "section": "clamp(48px, 8vw, 104px)"
+    }
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Filled working-green action on paper; the main call to act.",
+      "html": "<button class=\"ds-btn-primary\">See the software</button>",
+      "css": ".ds-btn-primary{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px 22px;border:1.5px solid transparent;border-radius:4px;background:var(--green,#0f6b4f);color:#fff;font:600 17px/1.6 var(--body, 'Anek Bangla', system-ui, sans-serif);cursor:pointer;transition:background-color .25s cubic-bezier(.16,1,.3,1),transform .25s cubic-bezier(.16,1,.3,1)}.ds-btn-primary:hover{background:var(--green-hover,#0b5640)}.ds-btn-primary:active{transform:translateY(1px)}.ds-btn-primary:focus-visible{outline:3px solid var(--serial,#b3261e);outline-offset:3px;border-radius:4px}"
+    },
+    {
+      "name": "Line Button",
+      "kind": "button",
+      "refersTo": "button-line",
+      "description": "Outlined secondary action; fills ink green on hover.",
+      "html": "<button class=\"ds-btn-line\">Contact me</button>",
+      "css": ".ds-btn-line{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px 22px;border:1.5px solid var(--ink,#0a3d31);border-radius:4px;background:transparent;color:var(--ink,#0a3d31);font:600 17px/1.6 var(--body, 'Anek Bangla', system-ui, sans-serif);cursor:pointer;transition:background-color .25s cubic-bezier(.16,1,.3,1),color .25s cubic-bezier(.16,1,.3,1)}.ds-btn-line:hover{background:var(--ink,#0a3d31);color:var(--on-ink,#f1f4ec)}.ds-btn-line:active{transform:translateY(1px)}.ds-btn-line:focus-visible{outline:3px solid var(--serial,#b3261e);outline-offset:3px;border-radius:4px}"
+    },
+    {
+      "name": "Filter Pills",
+      "kind": "chip",
+      "refersTo": "filter-pill",
+      "description": "Pressed-state pills that filter the project notes by type.",
+      "html": "<div class=\"ds-filters\"><button class=\"ds-pill\" aria-pressed=\"true\">All</button><button class=\"ds-pill\" aria-pressed=\"false\">Farm</button><button class=\"ds-pill\" aria-pressed=\"false\">Finance</button></div>",
+      "css": ".ds-filters{display:flex;gap:8px;flex-wrap:wrap}.ds-pill{min-height:40px;padding:6px 18px;border:1px solid var(--ink,#0a3d31);border-radius:999px;background:transparent;color:var(--ink,#0a3d31);font:600 .95rem var(--body, 'Anek Bangla', system-ui, sans-serif);cursor:pointer;transition:background-color .25s cubic-bezier(.16,1,.3,1),color .25s cubic-bezier(.16,1,.3,1)}.ds-pill:hover{background:var(--paper-2,#e6ebe0)}.ds-pill[aria-pressed='true']{background:var(--ink,#0a3d31);color:var(--on-ink,#f1f4ec)}.ds-pill:focus-visible{outline:3px solid var(--serial,#b3261e);outline-offset:3px;border-radius:4px}"
+    },
+    {
+      "name": "Note Face",
+      "kind": "custom",
+      "refersTo": "note-face",
+      "description": "The hero: ink-green field with mint guilloche (revealed by a single fade and settle), microprint edges, and a denomination numeral.",
+      "html": "<section class=\"ds-face\"><svg class=\"ds-guil\" viewBox=\"0 0 400 200\" preserveAspectRatio=\"xMidYMid slice\" aria-hidden=\"true\"><circle cx=\"110\" cy=\"100\" r=\"70\"/><circle cx=\"110\" cy=\"100\" r=\"56\"/><circle cx=\"110\" cy=\"100\" r=\"42\"/><circle cx=\"290\" cy=\"100\" r=\"50\"/><circle cx=\"290\" cy=\"100\" r=\"36\"/></svg><div class=\"ds-micro\" aria-hidden=\"true\">MOHAMMAD KHAN · SOFTWARE · MOHAMMAD KHAN · SOFTWARE · MOHAMMAD KHAN · SOFTWARE · MOHAMMAD KHAN · SOFTWARE ·</div><div class=\"ds-face-body\"><h1>Software built for the way Bangladeshi businesses work.</h1><div class=\"ds-denom\"><b>2</b><span>working software</span></div></div></section>",
+      "css": ".ds-face{position:relative;isolation:isolate;overflow:hidden;background:var(--ink,#0a3d31);color:var(--on-ink,#f1f4ec)}.ds-guil{position:absolute;inset:0;width:100%;height:100%;z-index:-1}.ds-guil circle{fill:none;stroke:var(--mint,#8fd9b8);stroke-width:.6;opacity:.3;vector-effect:non-scaling-stroke}.ds-micro{font:400 8px/1 var(--body, 'Anek Bangla', system-ui, sans-serif);letter-spacing:.22em;text-transform:uppercase;white-space:nowrap;overflow:hidden;color:var(--mint,#8fd9b8);opacity:.75;padding:9px 0;border-bottom:1px solid rgb(143 217 184 / .3)}.ds-face-body{position:relative;padding:32px 24px 28px;display:flex;justify-content:space-between;align-items:flex-end;gap:16px}.ds-face h1{margin:0;font:400 clamp(1.8rem,5vw,2.6rem)/1.12 var(--display, 'Tiro Bangla', Georgia, serif);max-width:15ch}.ds-denom{display:flex;align-items:flex-end;gap:12px}.ds-denom b{font:400 4.5rem/.82 var(--display, 'Tiro Bangla', Georgia, serif);color:var(--mint,#8fd9b8)}.ds-denom span{color:var(--mint,#8fd9b8);font:400 .9rem/1.25 var(--body, 'Anek Bangla', system-ui, sans-serif);max-width:9ch;padding-bottom:4px}"
+    },
+    {
+      "name": "Ink Rosette and Paper Microprint",
+      "kind": "custom",
+      "refersTo": "note-face",
+      "description": "Paper-section ornament: microprint divider between hairlines, and a right-anchored ink guilloche rosette at 16% behind the contact text.",
+      "html": "<div class=\"ds-paper\"><div class=\"ds-micro-paper\" aria-hidden=\"true\">MOHAMMAD KHAN · SOFTWARE · MOHAMMAD KHAN · SOFTWARE · MOHAMMAD KHAN · SOFTWARE · MOHAMMAD KHAN · SOFTWARE · MOHAMMAD KHAN · SOFTWARE ·</div><section class=\"ds-contact\"><svg class=\"ds-rosette\" viewBox=\"0 0 400 400\" aria-hidden=\"true\"><circle cx=\"200\" cy=\"200\" r=\"160\"/><circle cx=\"200\" cy=\"200\" r=\"130\"/><circle cx=\"200\" cy=\"200\" r=\"100\"/><circle cx=\"200\" cy=\"200\" r=\"70\"/></svg><h2>Tell me what your business needs.</h2></section></div>",
+      "css": ".ds-micro-paper{font:400 8px/1 var(--body, 'Anek Bangla', system-ui, sans-serif);letter-spacing:.22em;text-transform:uppercase;white-space:nowrap;overflow:hidden;color:var(--ink,#0a3d31);opacity:.5;padding:9px 0;border-block:1px solid var(--line,#b4c2b6);user-select:none}.ds-contact{position:relative;isolation:isolate;overflow:hidden;padding:48px 24px;min-height:200px}.ds-rosette{position:absolute;top:0;right:-4%;height:100%;width:min(80%,360px);z-index:-1}.ds-rosette circle{fill:none;stroke:var(--ink,#0a3d31);stroke-width:.6;opacity:.16;vector-effect:non-scaling-stroke}.ds-contact h2{margin:0;max-width:18ch;font:400 clamp(2rem,4.6vw,2.6rem)/1.12 var(--display, 'Tiro Bangla', Georgia, serif)}"
+    },
+    {
+      "name": "Window",
+      "kind": "card",
+      "refersTo": "window",
+      "description": "The see-through aperture: paper frame, bordered 150% crop of the real screen (top left by default, panel-offset via margin-left -50% and margin-top -7% when needed), red serial across the top edge.",
+      "html": "<figure class=\"ds-window\"><span class=\"ds-serial\">№ 001</span><div class=\"ds-crop\" role=\"img\" aria-label=\"Product screenshot\"><div class=\"ds-shot\"></div></div><figcaption>Dashboard, sample data</figcaption></figure>",
+      "css": ".ds-window{position:relative;margin:0;padding:10px;max-width:360px;background:var(--paper,#f1f4ec);border-radius:6px;outline:1px solid var(--mint,#8fd9b8);outline-offset:5px}.ds-crop{display:block;overflow:hidden;aspect-ratio:16/10;border:1px solid var(--line,#b4c2b6);border-radius:2px;background:#fff}.ds-shot{width:150%;aspect-ratio:16/10;background:var(--paper-2,#e6ebe0);transform-origin:top left}.ds-serial{position:absolute;top:-13px;left:14px;padding:1px 10px;border-radius:3px;background:var(--paper,#f1f4ec);color:var(--serial,#b3261e);font:600 .9rem/1.6 var(--body, 'Anek Bangla', system-ui, sans-serif);font-variant-numeric:tabular-nums;letter-spacing:.1em}.ds-window figcaption{padding:8px 2px 0;color:var(--muted,#3f4f46);font:400 .85rem/1.6 var(--body, 'Anek Bangla', system-ui, sans-serif)}"
+    },
+    {
+      "name": "Note Card",
+      "kind": "card",
+      "refersTo": "note-card",
+      "description": "A project as a numbered note: border, dark inset rule, window with a cropped screenshot, title, tagline, chips, actions.",
+      "html": "<article class=\"ds-note\"><figure class=\"ds-nwin\"><span class=\"ds-nserial\">№ 001</span><div class=\"ds-ncrop\" role=\"img\" aria-label=\"Screenshot\"><div class=\"ds-nshot\"></div></div></figure><h3>FarmOps</h3><p class=\"ds-tag\">Farm profit, ponds, sheds, herds, workers and buyers.</p><ul class=\"ds-chips\"><li>Farm</li><li>Mobile</li></ul><a class=\"ds-link\" href=\"#\">Open project<svg class=\"ds-ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"/></svg></a></article>",
+      "css": ".ds-note{position:relative;display:grid;gap:18px;align-content:start;max-width:420px;padding:24px;background:var(--paper-2,#e6ebe0);border:1px solid var(--line,#b4c2b6);border-radius:6px}.ds-note::before{content:'';position:absolute;inset:6px;border:1px solid #7f9a8a;border-radius:3px;pointer-events:none}.ds-note>*{position:relative}.ds-nwin{margin:0;padding:8px;background:var(--paper,#f1f4ec);border:1px solid var(--line,#b4c2b6);border-radius:6px}.ds-ncrop{display:block;overflow:hidden;aspect-ratio:16/10;border:1px solid var(--line,#b4c2b6);border-radius:2px;background:#fff}.ds-nshot{width:150%;aspect-ratio:16/10;background:var(--paper-2,#e6ebe0);transform-origin:top left;transition:transform .6s cubic-bezier(.16,1,.3,1)}.ds-nwin:hover .ds-nshot{transform:scale(1.03)}.ds-nserial{position:absolute;top:-12px;left:12px;padding:1px 10px;border-radius:3px;background:var(--paper-2,#e6ebe0);color:var(--serial,#b3261e);font:600 .9rem/1.6 var(--body, 'Anek Bangla', system-ui, sans-serif);font-variant-numeric:tabular-nums;letter-spacing:.1em}.ds-note h3{margin:0;font:400 1.8rem/1.12 var(--display, 'Tiro Bangla', Georgia, serif)}.ds-tag{margin:0;color:var(--muted,#3f4f46);font:400 1.05rem/1.6 var(--body, 'Anek Bangla', system-ui, sans-serif)}.ds-chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}.ds-chips li{padding:2px 10px;border:1px solid var(--line,#b4c2b6);border-radius:999px;background:var(--paper,#f1f4ec);color:var(--muted,#3f4f46);font:500 .82rem/1.6 var(--body, 'Anek Bangla', system-ui, sans-serif)}.ds-link{display:inline-flex;align-items:center;gap:6px;color:var(--ink,#0a3d31);font:600 17px/1.6 var(--body, 'Anek Bangla', system-ui, sans-serif)}.ds-link:focus-visible{outline:3px solid var(--serial,#b3261e);outline-offset:3px;border-radius:4px}.ds-ico{width:1.05em;height:1.05em;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}"
+    },
+    {
+      "name": "Specimen Note",
+      "kind": "card",
+      "refersTo": "note-specimen",
+      "description": "The dashed 'next note' slot that closes the grid and invites a new commission.",
+      "html": "<div class=\"ds-spec\"><span class=\"ds-big\">№ 003</span><div><h3>Your software</h3><p>The next note in the series.</p></div><a class=\"ds-spec-btn\" href=\"#\">Contact me</a></div>",
+      "css": ".ds-spec{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px 32px;padding:28px;background:transparent;border:1px dashed var(--line,#b4c2b6);border-radius:6px}.ds-spec::before{content:'';position:absolute;inset:6px;border:1px dashed #7f9a8a;border-radius:3px;pointer-events:none}.ds-big{font:400 3.4rem/1 var(--display, 'Tiro Bangla', Georgia, serif);color:var(--serial,#b3261e);font-variant-numeric:tabular-nums}.ds-spec h3{margin:0;font:400 1.8rem/1.12 var(--display, 'Tiro Bangla', Georgia, serif)}.ds-spec p{margin:0;color:var(--muted,#3f4f46);font:400 17px/1.6 var(--body, 'Anek Bangla', system-ui, sans-serif)}.ds-spec-btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;border:1.5px solid var(--ink,#0a3d31);border-radius:4px;color:var(--ink,#0a3d31);font:600 17px/1.6 var(--body, 'Anek Bangla', system-ui, sans-serif);text-decoration:none;transition:background-color .25s cubic-bezier(.16,1,.3,1),color .25s cubic-bezier(.16,1,.3,1)}.ds-spec-btn:hover{background:var(--ink,#0a3d31);color:var(--on-ink,#f1f4ec)}.ds-spec-btn:focus-visible{outline:3px solid var(--serial,#b3261e);outline-offset:3px}"
+    },
+    {
+      "name": "Points Band Item",
+      "kind": "custom",
+      "refersTo": "points-band",
+      "description": "A \"what you get\" point: 5px double ink rule, serif title, muted sentence. No serial, no icon.",
+      "html": "<div class=\"ds-point\"><h3>Phones first</h3><p>Built to work on a low-end phone and a slow connection.</p></div>",
+      "css": ".ds-point{display:grid;gap:10px;align-content:start;max-width:260px;padding:14px 0 0;border-top:5px double var(--ink,#0a3d31)}.ds-point h3{margin:0;font:400 1.35rem/1.12 var(--display, 'Tiro Bangla', Georgia, serif)}.ds-point p{margin:0;color:var(--muted,#3f4f46);font:400 17px/1.6 var(--body, 'Anek Bangla', system-ui, sans-serif)}"
+    },
+    {
+      "name": "Gallery Thumbnails",
+      "kind": "custom",
+      "refersTo": "gallery-thumb",
+      "description": "Project gallery selector: small cropped thumbs, pressed one ringed in ink.",
+      "html": "<div class=\"ds-thumbs\"><button class=\"ds-thumb\" aria-pressed=\"true\" aria-label=\"Screenshot 1\"><span></span></button><button class=\"ds-thumb\" aria-pressed=\"false\" aria-label=\"Screenshot 2\"><span></span></button><button class=\"ds-thumb\" aria-pressed=\"false\" aria-label=\"Screenshot 3\"><span></span></button></div>",
+      "css": ".ds-thumbs{display:flex;gap:10px;flex-wrap:wrap}.ds-thumb{width:96px;padding:3px;border:1.5px solid var(--line,#b4c2b6);border-radius:4px;background:var(--paper,#f1f4ec);cursor:pointer}.ds-thumb span{display:block;height:56px;border-radius:2px;background:var(--paper-2,#e6ebe0)}.ds-thumb[aria-pressed='true']{border-color:var(--ink,#0a3d31);outline:2px solid var(--ink,#0a3d31);outline-offset:1px}.ds-thumb:focus-visible{outline:3px solid var(--serial,#b3261e);outline-offset:3px;border-radius:4px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Security-Print Taka Note",
+    "overview": "\n**Creative North Star: \"The Security-Print Taka Note\"**\n\nThe site is a Bangladeshi banknote and the software is the thing it guarantees. The hero is a deep ink-green note face worked with fine mint guilloche and microprint edges; each project is a numbered note with an inset rule and a see-through window holding a real screenshot; serial numbers in red are the catalog map. It reads as official, exact, and calm: something printed to be trusted, not a dark-mode portfolio grid.\n\nDensity is moderate and structured. Everything is flat paper with hairlines: there are no shadows, no gradients, no glass. Ornament is limited to where a note would carry it (the hero field, the thin microprint strips, and one quiet ink rosette at the contact section); content surfaces stay quiet so the screenshots do the persuading. Bangla and English are set with equal care in a Bengali-capable serif for display and a Bengali-capable sans for text.",
+    "keyCharacteristics": [
+      "Pale cool note stock as the ground; deep ink green owns the hero and footer.",
+      "Red appears only as serial numbers and as the keyboard focus ring.",
+      "Fine-line mint guilloche on green, drawn from maths at 0.6px stroke, never bitmap. One ink-colored rosette of the same engraving repeats on paper at the contact section, with microprint dividers marking the band edges.",
+      "Screenshots are cropped to a zoomed window (150%, top left by default) so the product's interface reads at note size; a screenshot whose useful panel is elsewhere is offset to that panel (the business project shows its right-hand panel).",
+      "Cards are notes: 1px border, an inner rule inset 6px, and a window frame around every screenshot.",
+      "Project serials (`№ 001`, `№ 002`, ...) are the only wayfinding system.",
+      "Flat: depth comes from borders, tone steps, and rules, never from shadow.",
+      "Bangla is first-class: looser line height, no negative tracking."
+    ],
+    "rules": [
+      {
+        "name": "The Serial-Only Red Rule",
+        "body": "Red marks serial numbers and focus, nothing else. It is never a button, a link, an alert color, or decoration; its scarcity is what makes a serial read as a serial.",
+        "section": "colors"
+      },
+      {
+        "name": "The Ink Owns the Field Rule",
+        "body": "Green fills are reserved for the hero note face, the footer, and active (pressed) controls. Content sections sit on paper, never on green.",
+        "section": "colors"
+      },
+      {
+        "name": "The Paper Steps Rule",
+        "body": "Surface hierarchy is two paper tones (Note Stock, Note Stock Deep) plus Hairline. A new surface picks one of these; it does not invent a third tint.",
+        "section": "colors"
+      },
+      {
+        "name": "The Engraved Numeral Rule",
+        "body": "Numbers that are part of the note (denomination, serials) use the display serif or tabular figures; they are never set in a generic sans at display size.",
+        "section": "typography"
+      },
+      {
+        "name": "The Bangla Leading Rule",
+        "body": "Under Bengali language, headings use line-height 1.3 with zero letter-spacing and body 1.8. Bangla is never squeezed to Latin proportions.",
+        "section": "typography"
+      },
+      {
+        "name": "The Microprint Is Texture Rule",
+        "body": "The 8px microprint carries no information. Anything a visitor must read is at 0.82rem or larger.",
+        "section": "typography"
+      },
+      {
+        "name": "The No-Shadow Rule",
+        "body": "No `box-shadow` anywhere. If something must stand out, add a rule, an outline, or a tone step.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Inner Rule Rule",
+        "body": "Every note card carries its inset rule in Dark Rule (#7f9a8a; 6px inside, 3px radius). Specimen notes keep the same inset but dashed.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** keep red (#b3261e, or #ffb4ab on ink) for serial numbers and focus only.",
+      "**Do** frame every product screenshot in a window (or the gallery stage): paper plate, hairline-bordered image, red serial across the top edge; crop hero and card screenshots to 150%, top left unless another panel is the point.",
+      "**Do** give every new project a note in the grid with the next serial in sequence; adding a project is a data change.",
+      "**Do** draw ornament as thin vector lines: 0.6px non-scaling strokes, mint on ink and Ink Green at 16% opacity on paper.",
+      "**Do** draw arrows and link marks as authored line SVGs that inherit the label color.",
+      "**Do** mark transitions between paper sections with a paper microprint divider and head each \"what you get\" point with a double rule alone.",
+      "**Do** build depth from the inset 6px rule, hairline borders, and the two paper tones.",
+      "**Do** use `aria-pressed` pills for any toggle or filter, 40px tall minimum, and show focus with the 3px ring (mint on ink).",
+      "**Do** set Bangla with line-height 1.8 body, 1.3 headings, and zero letter-spacing.",
+      "**Do** keep decorative layers (`guilloche`, microprint, denomination duplicate) `aria-hidden` and provide the real value to screen readers.",
+      "**Do** honor reduced motion by removing the guilloche reveal and zeroing transitions.",
+      "**Do** say that screens show sample data wherever real-looking screenshots appear."
+    ],
+    "donts": [
+      "**Don't** add `box-shadow`, gradients, glass, or glow to any surface.",
+      "**Don't** fill content sections with Ink Green, or put guilloche behind reading text beyond the hero note face and the single right-anchored 16% ink rosette in contact.",
+      "**Don't** use icons as decoration in the points band, or text glyphs for arrows.",
+      "**Don't** use a dark-mode portfolio grid or a split hero with a badge row; the hero is the note face.",
+      "**Don't** put any information into microprint or text under 0.82rem.",
+      "**Don't** use rounded corners above 6px on rectangles, or pills for anything that is not a switch, filter, or chip.",
+      "**Don't** show invented clients, counts, prices, phone numbers, or demo URLs; only the real screenshots, videos, and GitHub link.",
+      "**Don't** introduce a third paper tint or a new accent hue."
+    ]
+  }
+}
